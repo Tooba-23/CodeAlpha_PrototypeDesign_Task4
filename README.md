@@ -113,3 +113,7 @@ Alvira’s Kitchen app design focuses on providing a seamless, intuitive, and vi
 
 Prototype Link:
 [Click here to view the Figma Prototype](https://www.figma.com/proto/ehL6Xu4d7DZFa2DHXRtzxx/CodeAlpha_Prototype_Design_Task4?node-id=0-1&t=fM1qSB7KDE4aWrjt-1)
+
+Linkedin Post Link:
+[Click here to view the Linkedin Post Link][(https://www.figma.com/proto/ehL6Xu4d7DZFa2DHXRtzxx/CodeAlpha_Prototype_Design_Task4?node-id=0-1&t=fM1qSB7KDE4aWrjt-1)
+](https://www.linkedin.com/posts/tooba-naz-595708340_codealpha-uiuxdesign-prototypedesign-activity-7397342193532784640-rZT8?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFWIzUEBrNn5r02-LgAZuSf1hBwGeJ4B5VE)
